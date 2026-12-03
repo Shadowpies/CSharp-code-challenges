@@ -1,0 +1,3 @@
+Download debugging mappen
+
+kør "dotnet run --project .\Banksystem_debugging\" i mappen.
