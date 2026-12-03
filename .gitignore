@@ -9,7 +9,7 @@
 
 *.bkp
 *.dtmp
-
+*.drawio
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
